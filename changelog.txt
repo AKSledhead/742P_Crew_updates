@@ -1,0 +1,13 @@
+﻿1.0.0
+- Added: Initial public release of 742P Crew for the Felis Boeing 747-200 Passenger in X-Plane 12
+- Added: First officer and flight engineer gate-to-gate flows with galley power, 3-pack cabin air, and United takeoff bleed modes
+- Added: All ten normal checklists verified against live cockpit switches, with Full, Short, and Silent voice modes
+- Added: Dynamic takeoff and approach briefings, flight-deck callouts, and a built-in Quick Reference Handbook for failures
+- Added: Widebody 11-attendant cabin crew and Chief Purser interphone with muffled cabin PAs, NITS briefings, and optional MedLink events
+- Added: JT9D-7J Performance Tool in Boeing OPT and Classic views with assumed-temperature EPR derates, landing distances, brake cooling, and Set Bugs and Set Trim
+- Added: Preflight fire, smoke, warning, lamp, radar, GPWS, and TCAS system tests with a Settings toggle
+- Added: Automatic display units following the Felis EFB (lb or kg) and customizable Settings guided by a First-Time Setup walkthrough
+- Added: Single-key crew progression bindings, optional first officer approach flaps, and optional radio altitude callouts (100 to 10 ft)
+- Added: Cooperative climb, cruise, step-climb, turbulence, and go-around handoff with Modern Avionics Delco PMS and CMA VNAV
+- Added: Automatic cloud and precipitation anti-ice with 5 nm look-ahead, automated fuel heat, United 747-238B fuel scheduling, and live APU cooldown timers
+- Added: Studio voice packs, automatic muting of built-in aircraft voices, optional offline voice commands (work in progress), cockpit tablet and Felis EFB support with adjustable brightness, flight recovery after reload, and in-sim update notices

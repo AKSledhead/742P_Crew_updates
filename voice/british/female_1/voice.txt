@@ -1,0 +1,3 @@
+name=British female 1
+roles=flight_attendant
+sts=true

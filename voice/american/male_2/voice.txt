@@ -1,0 +1,3 @@
+name=American male 2
+roles=captain,first_officer,flight_engineer
+sts=true
