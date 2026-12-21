@@ -1,4 +1,12 @@
-﻿1.0.0
+﻿1.0.1
+- Fixed: First Officer, Flight Engineer, Callouts, and Report a Problem popups now stay inside the floating panel so buttons always respond
+- Fixed: Disabling and re-enabling the plugin in Plugin Admin cleanly hides and restores windows and cockpit tablet controls
+- Fixed: Taxi checklist APU check now accepts the APU running when Keep APU on for takeoff or APU alternate bleed takeoff is selected
+- Fixed: False hot-brake warning during the flight engineer's preflight brake temperature test
+- Changed: Chief Purser passenger count now uses your SimBrief flight plan first and falls back to the aircraft passenger load if no plan is loaded
+- Added: Optional Kai Tak (VHHX) X-Plane 12 navigation data restore archive in the plugin's extras folder
+
+1.0.0
 - Added: Initial public release of 742P Crew for the Felis Boeing 747-200 Passenger in X-Plane 12
 - Added: First officer and flight engineer gate-to-gate flows with galley power, 3-pack cabin air, and United takeoff bleed modes
 - Added: All ten normal checklists verified against live cockpit switches, with Full, Short, and Silent voice modes
