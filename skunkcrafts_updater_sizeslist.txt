@@ -2,6 +2,7 @@
 64/mac.xpl|13828336
 64/win.xpl|6481920
 changelog.txt|1688
+extras/Kai_Tak_Restore.7z|17489
 LICENSE.txt|1308
 speech/lin/libvosk.so|25986496
 speech/mac/libvosk.dylib|12533472
