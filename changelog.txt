@@ -1,4 +1,17 @@
-﻿1.0.1
+﻿1.1.0
+- Added: Full flight engineer support for the optional 4-Reserve fuel tank retrofit (Reserve Tanks 2 and 3), including flaps-up transfer, lateral balance monitoring, 342 kt speed protection, and after-landing valve closure
+- Added: Flight-page Reserve 2 and 3 fuel card with Fill, Match SimBrief (following the Boeing 747-200 loading order and rebalancing the center wing tank), and Empty controls, plus live transfer progress and 342 kt overspeed alerts
+- Added: Automatic captain and first officer airspeed indicator NORM and AUX FUEL (342 kt) selector switching in preflight and automatic reset to NORM once Reserve 2 and 3 empty
+- Added: Active flight engineer temperature control across all five passenger cabin zones
+- Added: Guided emergency fuel jettison on the Profile page with live flow rate, time remaining, and automatic shutoff at target landing weight
+- Added: Oceanic waypoint and fuel score tracker with a 5-minute position-report heads-up
+- Added: Captain PA announcements (Welcome, Cruise Update, Top of Descent, Turbulence), automatic cabin mood lighting, long-haul crew-rest bunk rotation reminders, and arrival deplaning tracking
+- Added: Live weight and balance drift alert on the Flight page with one-click Takeoff OPT recalculation after late fuel or payload changes
+- Added: Post-flight debrief summary with block times, touchdown sink rate, peak G, trip fuel versus plan, and logbook export
+- Added: BeyondATC ATIS and CPDLC step-climb support, automatically yielding when CMA-9000 handles BeyondATC directly
+- Fixed: Alternate bleed takeoff with the APU running now completes pack and APU shutdown cleanly even if the autopilot is disconnected early during climb-out
+
+1.0.1
 - Fixed: First Officer, Flight Engineer, Callouts, and Report a Problem popups now stay inside the floating panel so buttons always respond
 - Fixed: Disabling and re-enabling the plugin in Plugin Admin cleanly hides and restores windows and cockpit tablet controls
 - Fixed: Taxi checklist APU check now accepts the APU running when Keep APU on for takeoff or APU alternate bleed takeoff is selected
