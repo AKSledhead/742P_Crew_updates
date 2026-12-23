@@ -1,4 +1,27 @@
-﻿1.1.0
+﻿1.2.0
+- Added: Automatic synchronization with Felis manual saves and autosaves so reloading a saved flight restores your crew phase, completed checklists, flight plan, speeds, and active climb, cruise, and fuel monitors cleanly, plus Jump-to-Waypoint cruise safety
+- Added: Cruise arrival weather watch that alerts you if your destination deteriorates into IFR or LIFR enroute, refreshes Landing OPT weather in the background, and links straight to Landing OPT
+- Added: Load into airplane button in the SimBrief card that sends block fuel and payload to Felis Fast Load in one click, including the Boeing 4-Reserve loading split when Reserve Tanks 2 and 3 are fitted
+- Added: Chief Purser live Felis realistic passenger boarding progress on the Flight page, holding ready-for-pushback and arm-doors calls until boarding finishes and announcing completion
+- Added: Standalone-safe Modern Avionics v1.3.1.4+ integration with First Officer visual CMA-9000 right CDU and Delco PMS programming (with Captain EXEC option and Cancel), incoming CPDLC and ACARS alerts, 3-channel autoland status and downgrade warnings, VNAV and EIDS exceedance alerts, preflight EIDS max-indication reset, and 4-Column FMA and Save Layout to Livery controls in Settings
+- Added: First Officer parking brake set and parking brake off callouts on the ground below 15 kt
+- Changed: Left-rail Profile tab is now named Enroute with live climb, vertical profile, oceanic log, and planned steps on top and collapsible setup drawers below, paired with a live Cruise Strip on the Flight page
+- Changed: Performance tab now opens directly into Boeing OPT or Classic View (auto-selecting Takeoff or Landing by flight phase) with built-in Brief buttons, collapsible Departure and Arrival Settings drawers, and two-way Landing flaps and autobrake sync
+- Changed: Auto step climbs now step up once true optimum altitude reaches 1,000 ft below the next hemispheric level (within the cruise thrust ceiling), and the Enroute page displays true weight-optimum altitude
+- Changed: Landing and Takeoff Performance Sync Sim now pull wind, temperature, and altimeter directly from the selected airport's METAR (including manual weather entries) instead of high-altitude ambient air at Top of Descent
+- Changed: Departure nav button in Takeoff settings now automatically labels itself FMS or INS based on the installed navigation system
+- Changed: JT9D-7J engine starts now engage the alternate ignition system in FLT START alongside today's odd/even system in GND START, releasing both on starter cutout
+- Changed: Flight Engineer fuel heat now sets switches to AUTO in flight when engine fuel temperature approaches +5 C (releasing above +8 C or below 10,000 ft on descent), runs the 10-minute outboard cycle at -5 C or colder unconditionally, and repeats cold-fuel taxi cycles every 30 minutes during prolonged taxiing
+- Changed: Preflight now keeps all three packs on, sets Recirculation Fan 1 off with Fans 2, 3, and 4 on, and turns both probe heaters on
+- Changed: Flight Engineer panel background lighting now turns off from taxi-out through taxi-in for a darker flight deck while keeping integral gauge lighting on
+- Fixed: Normal and NADP-2 departures now hold takeoff thrust past 1,200 ft AGL until Flaps 5 is selected, and NADP-1 departures hold takeoff thrust through 1,500 ft AGL while maintaining the V2+10 climb rate
+- Fixed: Approach briefing now briefs the destination METAR surface wind instead of upper-level descent winds
+- Fixed: Body gear steering no longer disarms early on breakaway thrust before turning onto the runway; it now waits until aligned within 10 degrees of runway heading
+- Fixed: Body gear steering disarm callout now plays cleanly across all flight-deck voice packs
+- Fixed: JT9D-7J oil quantity check no longer triggers false low-oil holds on healthy engines with 4.0 to 4.5 gallons
+- Fixed: Chief Purser no longer announces all doors disarmed before the Captain commands disarm doors and cross-check after arrival
+
+1.1.0
 - Added: Full flight engineer support for the optional 4-Reserve fuel tank retrofit (Reserve Tanks 2 and 3), including flaps-up transfer, lateral balance monitoring, 342 kt speed protection, and after-landing valve closure
 - Added: Flight-page Reserve 2 and 3 fuel card with Fill, Match SimBrief (following the Boeing 747-200 loading order and rebalancing the center wing tank), and Empty controls, plus live transfer progress and 342 kt overspeed alerts
 - Added: Automatic captain and first officer airspeed indicator NORM and AUX FUEL (342 kt) selector switching in preflight and automatic reset to NORM once Reserve 2 and 3 empty

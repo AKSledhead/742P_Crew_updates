@@ -1,7 +1,7 @@
-64/lin.xpl|390085157
-64/mac.xpl|2484464180
-64/win.xpl|814392776
-changelog.txt|4168728791
+64/lin.xpl|326725822
+64/mac.xpl|2485222932
+64/win.xpl|1422705979
+changelog.txt|1753454545
 extras/Kai_Tak_Restore.7z|2872075855
 LICENSE.txt|3985152937
 speech/lin/libvosk.so|2841509028
@@ -28,11 +28,11 @@ speech/win64/p742_winpthread.dll|1750782769
 THIRD_PARTY_NOTICES.txt|2318764080
 voice/american/female_1/lines.pak|1573130874
 voice/american/female_1/voice.txt|1479755578
-voice/american/male_1/lines.pak|355106690
+voice/american/male_1/lines.pak|96683104
 voice/american/male_1/voice.txt|3324494778
-voice/american/male_2/lines.pak|4047370946
+voice/american/male_2/lines.pak|823547142
 voice/american/male_2/voice.txt|426693391
-voice/american/male_3/lines.pak|824236397
+voice/american/male_3/lines.pak|1380174485
 voice/american/male_3/voice.txt|1403640988
 voice/british/female_1/lines.pak|423471390
 voice/british/female_1/voice.txt|1730333831
