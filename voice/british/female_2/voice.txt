@@ -1,0 +1,2 @@
+name=British female 2
+roles=captain,first_officer,flight_engineer
