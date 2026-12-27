@@ -1,4 +1,7 @@
-﻿1.3.4
+1.3.5
+- Added: Cold-and-dark and preflight APU starts now run the APU fire squib, fire warning, and fault test on DC power before turning the APU master on (when Preflight system tests is enabled), skipping the duplicate APU test during Flight Engineer preflight
+
+1.3.4
 - Changed: Split "Crew fly the climb" in Settings -> First Officer -> Autopilot and autothrottle into three independent options: Climb thrust and autothrottle, Engage autopilot on climb, and Manage climb pitch and speed. Turning off Engage autopilot on climb lets you hand-fly the departure as long as you want while the crew pick up the climb pitch and speed schedule once you engage the autopilot
 - Fixed: Updated the optional 4-Reserve fuel loading threshold to match the airplane's seven-tank capacity (118,032 kg before Reserves 2 and 3, 122,822 kg full)
 
