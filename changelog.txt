@@ -1,4 +1,11 @@
-﻿1.3.0
+﻿1.3.1
+- Added: Full Sperry FMCS support with 742 Crew: Modern Avionics across climb VNAV handoffs, First Officer right-CDU programming, runway mismatch checks, step climbs, and descent tracking, showing Sperry FMCS and Sperry VNAV labels instead of CMA-9000 and CMA VNAV
+- Added: FMC, CMA-9000, and Sperry FMCS takeoff and landing runway mismatch watch showing an amber alert on the Flight page and inside Takeoff and Landing OPT (and Classic View) with a one-click sync button whenever the nav computer runway disagrees with OPT or the approach briefing
+- Fixed: Selecting a runway in Landing OPT or Classic View Landing now updates the approach briefing, approach wind additive, Arrival Settings runway, and arrival wind callout immediately (syncing both ways with Arrival Settings without overwriting your arrival runway when inspecting an alternate airport)
+- Fixed: First Officer no longer calls "Localizer alive." at high descent altitude (such as FL310), while still on INS, or while flying outbound; localizer and glideslope alive calls now require being at or below 7,000 ft above field elevation, on Radio nav source, and inbound within 60 degrees of the front course
+- Fixed: Flight Engineer hydraulic temperature advisory in cruise now waits for 75 C sustained for 15 seconds (clearing at 68 C or below) so healthy systems running near 65 C during normal climbs and level-offs no longer trigger false alerts across all four systems
+
+1.3.0
 - Added: Five British flight-deck voice packs (British male 1 to 3 and British female 2 to 3) bundled and selectable for Captain, First Officer, and Flight Engineer alongside the Studio American voices
 - Added: Collins WXR-700X weather radar integration when 742 Crew: Modern Avionics is installed, operating the pedestal radar panel across preflight test, taxi, lineup, airborne tilt, descent, after landing, and checklists
 - Added: JT9D-7J takeoff stabilizer Green Band selector calculation (Nose Down, Mid, or Nose Up) in Boeing OPT and Classic View, set automatically by the First Officer and Set Trim and verified on the Before Takeoff checklist
