@@ -1,4 +1,8 @@
-﻿1.3.1
+﻿1.3.2
+- Fixed: American flight-deck voice packs (American male 1, 2, and 3) now call "Speed checks, flaps 20." instead of "Speed checks, flaps 30." when selecting Flaps 20 on approach
+- Fixed: Updated 28 additional retaken number, briefing, tailwind, and QRH voice clips across all eight flight-deck voice packs so spoken numbers and callouts match cockpit indications
+
+1.3.1
 - Added: Full Sperry FMCS support with 742 Crew: Modern Avionics across climb VNAV handoffs, First Officer right-CDU programming, runway mismatch checks, step climbs, and descent tracking, showing Sperry FMCS and Sperry VNAV labels instead of CMA-9000 and CMA VNAV
 - Added: FMC, CMA-9000, and Sperry FMCS takeoff and landing runway mismatch watch showing an amber alert on the Flight page and inside Takeoff and Landing OPT (and Classic View) with a one-click sync button whenever the nav computer runway disagrees with OPT or the approach briefing
 - Fixed: Selecting a runway in Landing OPT or Classic View Landing now updates the approach briefing, approach wind additive, Arrival Settings runway, and arrival wind callout immediately (syncing both ways with Arrival Settings without overwriting your arrival runway when inspecting an alternate airport)
