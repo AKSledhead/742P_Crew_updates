@@ -1,7 +1,7 @@
-64/lin.xpl|10193880
-64/mac.xpl|14668096
-64/win.xpl|6867456
-changelog.txt|13154
+64/lin.xpl|10202072
+64/mac.xpl|14700992
+64/win.xpl|6872064
+changelog.txt|13721
 extras/Kai_Tak_Restore.7z|17489
 LICENSE.txt|1308
 speech/lin/libvosk.so|25986496
